@@ -82,7 +82,16 @@ footer{padding-top:16px;border-top:1px solid #b0b4a9}
   <p>Turn on Sound in Settings. If you see Music and Effects sliders, you can adjust the two volumes separately. Set Music to 0% to hear just the effects. If the game is still silent, check your media volume and, on iPhone, Silent mode.</p>
   <section id="saves">
     <h2>Move your progress to another phone</h2>
-    <p>Games save your progress on your phone. If you don’t see Sync progress in Settings, your version only saves to this device. Deleting the app can remove your progress.</p>
+    <p>Games save your progress on your phone. Before deleting the app, check Settings for the option to <a href="#file">save a backup file</a> or <a href="#sync">sync your progress</a>. If neither appears, your version only saves to this device.</p>
+    <h3 id="file">Transfer without an account</h3>
+    <ol>
+      <li>On your first phone, open <strong>Settings → Transfer without an account → Save backup</strong>. Choose a private folder. Each game creates its own <code>.json</code> file.</li>
+      <li>Transfer the file to your other phone. Open the same game and tap <strong>Settings → Transfer without an account → Open backup</strong>. Select the file.</li>
+      <li>Under “Before you merge”, check which sections will change. Tap Merge progress and then Return home to see your personal bests. Choose Back without merging to leave your progress unchanged.</li>
+    </ol>
+    <p>The file contains your progress up to the moment you save it. After playing again, make a new backup to transfer your latest results. Unfinished games and settings stay on each device.</p>
+    <p>Anyone with the file can read your results and, for some Chispa challenges, your moves. Your storage provider may sync the file. When you no longer need it, delete it from the folder where you saved it.</p>
+    <h3 id="sync">Sync progress with your profile</h3>
     <p>Sync is optional and requires an internet connection. If your family shares a phone, check which profile is signed in before linking the game. The results on this device will merge with those in that profile.</p>
     <ol>
       <li>On your first phone, open <strong>Settings → Sync progress → Link to Ráfaga</strong>.</li>
@@ -99,7 +108,7 @@ footer{padding-top:16px;border-top:1px solid #b0b4a9}
     <p><strong><a href="https://rafaga-play.alvaromarin.chatgpt.site/sync/?lang=en&amp;action=delete">Delete my Ráfaga profile and data</a></strong> opens the process on the web. Sign in with ChatGPT, check the profile and review the summary. You’ll need to confirm twice to proceed.</p>
     <p>In Chispa, Pliegue, Salitre and Ráfaga, you can also open Sync progress and choose Delete profile and data without linking your device. If it’s already linked, look under More options.</p>
     <p>This removes your Ráfaga profile, device permissions, cloud saves for all games, private web collection, submissions, your own public games and your Studio files.</p>
-    <p>Your ChatGPT account and local data on each device stay intact. Remixes published by other people and copies you’ve already shared are unaffected.</p>
+    <p>Your ChatGPT account, local data on each device and any game backup files you saved stay intact. Remixes published by other people and copies you’ve already shared are unaffected.</p>
   </section>
   <h2 id="contact">Contact</h2>
   <p>Email <a href="mailto:info@singularityingenieria.com">info@singularityingenieria.com</a> with the game, phone model, iOS or Android version and the steps you took. Hide personal details in screenshots and never send linking codes or passwords.</p>
