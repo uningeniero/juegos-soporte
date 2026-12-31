@@ -43,7 +43,7 @@ footer{padding-top:16px;border-top:1px solid #b0b4a9}
 <body>
 <nav><strong>Singularity · iPhone and Android games</strong><a href="help.html">Help and contact</a><a href="privacidad.html" lang="es" hreflang="es">Español</a></nav>
 <main>
-  <small>30 December 2026</small>
+  <small>31 December 2026</small>
   <h1>Game privacy policy</h1>
   <p class="blurb">You can play Chispa, Pliegue and Salitre offline without an account. Playing does not send your results to Singularity Consulting, S. L. If your version supports it, you decide whether to <a href="#saves">save a backup file or sync progress</a>.</p>
 
@@ -59,6 +59,10 @@ footer{padding-top:16px;border-top:1px solid #b0b4a9}
     <p>If you see Transfer without an account in Settings, you can save a JSON file and open it in the same game on another device. The game processes the file on your device without sending it to Ráfaga.</p>
     <p>Anyone with the file can read your levels, scores, achievements, counters and dated daily results. For some completed Chispa challenges, they can also see your moves. Settings, unfinished games, Pliegue workshop designs and Salitre ghost car paths stay on your phone.</p>
     <p>Pick a private folder. Your storage provider may sync the file depending on your settings. To remove it, delete each copy where you saved it. Deleting your Ráfaga profile leaves these files intact.</p>
+    <h3>Trying sync on Android without an account</h3>
+    <p>If your Android game offers “Try without an account”, you can try syncing on one device for an hour without signing in or linking a profile. The trial save starts empty and only that game can use it. The app generates a new temporary key. The server stores its fingerprint, a separate random ID for the trial, the game, the platform and the dates of activation, use and expiry.</p>
+    <p>Only when you tap “Sync” does the app send the same progress data as it would for a linked profile, including levels, scores and the moves needed to verify solutions to some Chispa puzzles. The trial doesn’t import scores from other accounts.</p>
+    <p>If you unlink the trial device or delete the trial save, the server immediately deletes that save and revokes access. Your local progress stays on the device. If you let the trial expire, access ends after one hour. The server deletes expired trial data in batches as new linking or trial requests arrive.</p>
     <h3>Syncing with your profile</h3>
     <p>If you see Sync progress in Settings, you can link each game separately to your Ráfaga profile. If your family shares a phone, check which profile you’re using before merging scores.</p>
     <p>Singularity hosts Ráfaga on OpenAI’s Sites platform. ChatGPT handles sign-in on the website. The app never receives your password. Sync uses HTTPS to protect data in transit. The Ráfaga server can read your scores to merge them.</p>
@@ -67,7 +71,7 @@ footer{padding-top:16px;border-top:1px solid #b0b4a9}
     <p><strong>When you sync.</strong> The app sends levels, scores, achievements, counters and dated daily results only when you tap Sync. Some Chispa puzzles include the moves needed to verify the solution. The service merges this data with your private save and stores its date and version. Devices linked to the same game and profile can retrieve the merged results.</p>
     <p>Sync leaves your nickname, contacts, settings, unfinished games, drafts and workshop designs out of the save. Salitre driving inputs, driving paths and race replays stay on your phone.</p>
     <p><strong>How long we keep your data.</strong> We keep your cloud save until you delete it or your profile. When permission expires, the device loses access. The service deletes expired permissions in batches as it processes new authorizations.</p>
-    <h2>Revoke access or delete your save</h2>
+    <h2>Revoke access or delete a save from your profile</h2>
     <p>Open <strong>Settings → Sync progress → More options</strong> or visit the <a href="https://rafaga-play.alvaromarin.chatgpt.site/sync/?lang=en">Ráfaga saves and devices panel</a> with the same profile.</p>
     <ul>
       <li><strong>Unlink device</strong> removes this phone’s access to that game and keeps the cloud save.</li>
